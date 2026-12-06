@@ -17,3 +17,11 @@ npm run build      # static site written to ./out
 
 ## Edit content
 Links, nav, feature cards and figures live in `lib/site.ts`. `APP_URL` currently points at the GitHub repo; replace it with the store/release link.
+
+## Docs (MkDocs)
+Documentation for [V-MULTI-AI](https://github.com/Virtudant-AI/V-MULTI-AI) lives in `docs/` and is configured by `mkdocs.yml`. It builds into `public/docs`, so the Next export serves it at `/docs/` (the "Docs" nav link).
+```bash
+pip install -r requirements-docs.txt
+npm run docs       # build into public/docs, then run `npm run build`
+mkdocs serve       # live preview on http://127.0.0.1:8000
+```

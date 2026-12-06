@@ -1,19 +1,27 @@
 @import "tailwindcss";
 
+/* Tokens from the Multi-AI design system (single dark theme). */
 @theme {
-  --color-page: #17181f;
-  --color-band: #0f1014;
-  --color-surface: #23252f;
-  --color-brand: #673ab7;
-  --color-brand-soft: #b39ddb;
-  --color-ok: #4ade80;
-  --font-sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --color-sidebar: #0f1014;
+  --color-main: #17181f;
+  --color-card: #23252f;
+  --color-line: #ffffff14;
+  --color-code: #15161c;
+  --color-purple-200: #b39ddb;
+  --color-purple-400: #7e57c2;
+  --color-purple-500: #8c6bcc;
+  --color-purple-700: #512da8;
+  --color-fit-optimal: #4ade80;
+  --color-fit-possible: #facc15;
+  --color-fit-not-recommended: #f87171;
+  --font-sans: "Segoe UI", system-ui, Roboto, sans-serif;
+  --font-mono: Consolas, "SF Mono", Menlo, "Roboto Mono", "Courier New", monospace;
 }
 
 html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
-body { background: var(--color-page); color: #fff; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+body { background: var(--color-main); color: #fff; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
 
-:focus-visible { outline: 2px solid var(--color-brand-soft); outline-offset: 3px; border-radius: 6px; }
+:focus-visible { outline: 2px solid var(--color-purple-200); outline-offset: 3px; border-radius: 6px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

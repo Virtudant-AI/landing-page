@@ -12,6 +12,8 @@ export const NAV = [
   { label: "Engines", href: "#engines" },
   { label: "Models", href: "#models" },
   { label: "About", href: "#about" },
+  // Built by MkDocs into public/docs (see mkdocs.yml).
+  { label: "Docs", href: `${BASE_PATH}/docs/` },
 ];
 
 export const FEATURES = [
@@ -28,16 +30,9 @@ export const FEATURES = [
     icon: "download",
   },
   {
-    id: "models",
+    id: "fit",
     title: "Know the fit first",
     body: "Each model is rated Optimal, Possible or Not recommended for your phone before you download it.",
     icon: "clock",
   },
 ] as const;
-
-export const FIGURES = [
-  { value: "3", label: "Inference tiers" },
-  { value: "4", label: "Model-fit ratings" },
-  { value: "1", label: "Flutter & Python codebase" },
-  { value: "Local", label: "Inference first & only" },
-];

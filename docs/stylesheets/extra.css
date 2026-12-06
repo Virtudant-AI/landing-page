@@ -1,0 +1,17 @@
+/* Multi-AI design system tokens on Material's slate scheme. */
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #17181f;
+  --md-default-fg-color: #ffffff;
+  --md-default-fg-color--light: #ffffffb3;
+  --md-code-bg-color: #15161c;
+  --md-code-fg-color: #e6e1f5;
+  --md-primary-fg-color: #0f1014;
+  --md-primary-bg-color: #ffffff;
+  --md-accent-fg-color: #b39ddb;
+  --md-typeset-a-color: #8ab4f8;
+  --md-footer-bg-color: #0f1014;
+}
+.md-header, .md-tabs, .md-footer { background-color: #0f1014; box-shadow: none; }
+.md-typeset { font-family: "Segoe UI", system-ui, Roboto, sans-serif; }
+.md-typeset code, .md-typeset pre { font-family: Consolas, "SF Mono", Menlo, "Roboto Mono", monospace; }
+.md-typeset table:not([class]) { background: #23252f; border: 1px solid #ffffff14; border-radius: 10px; }

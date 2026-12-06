@@ -1,0 +1,38 @@
+site_name: Multi-AI docs
+site_description: Documentation for Multi-AI, a local-first chat client for on-device language models.
+repo_url: https://github.com/Virtudant-AI/V-MULTI-AI
+repo_name: Virtudant-AI/V-MULTI-AI
+docs_dir: docs
+# Built into public/ so Next's static export serves it at <base>/docs/.
+site_dir: public/docs
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: custom
+    accent: custom
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+extra_css:
+  - stylesheets/extra.css
+nav:
+  - Overview: index.md
+  - Getting started: getting-started.md
+  - Architecture: architecture.md
+  - Models: models.md
+  - Code tab: code-tab.md
+  - Releases: releases.md
+  - Security: security.md
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format

@@ -12,6 +12,14 @@ const nextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   reactStrictMode: true,
+  // Dev server doesn't resolve index.html for folders in public/, so map the MkDocs pages.
+  // Skipped in builds: rewrites aren't supported by static export.
+  ...(process.env.NODE_ENV === "development" && {
+    rewrites: async () => [
+      { source: "/docs", destination: "/docs/index.html" },
+      { source: "/docs/:path*/", destination: "/docs/:path*/index.html" },
+    ],
+  }),
 };
 
 export default nextConfig;

@@ -35,6 +35,13 @@ export function ClockIcon() {
     </svg>
   );
 }
+export function SparkIcon({ size = 20 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 2.5 14 9l6.5 3-6.5 3-2 6.5L10 15l-6.5-3L10 9l2-6.5Z" />
+    </svg>
+  );
+}
 export function MenuIcon() {
   return (
     <svg {...common}>

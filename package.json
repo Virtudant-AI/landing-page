@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "docs": "mkdocs build -q",
     "build": "next build",
     "lint": "next lint",
     "start": "npx serve out"
